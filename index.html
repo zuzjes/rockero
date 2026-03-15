@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Rockero</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <script src="script.js" defer></script>
+
+    <!-- Link to external CSS -->
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Josefin+Sans:ital,wght@0,100..700;1,100..700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<nav class="nav">
+    <a href="#info">Info</a>
+    <a href="#pasture">Pasture Breeding</a>
+    <a href="#gallery">Gallery</a>
+    <a href="#contact">Contact</a>
+</nav>
+<header>
+    <div class="header-text">
+        <h1>ROCKERO</h1>
+        <hr/>
+        <h3>Don Urbano Rolinga x Malena by Pato Real</h3>
+    </div>
+    <div class="header-image">
+        <img src="./images/photo2.jpg" alt="Stud Horse">
+    </div>
+</header>
+<section id="info" class="info-section">
+    <div class="info-row space">
+        <div class="info-image">
+            <img src="./images/photo13.jpeg" alt="Rockero side view">
+        </div>
+        <div class="info-image image-hidden">
+            <img src="./images/photo5%20copy.jpg" alt="Rockero side view">
+        </div>
+        <div class="info-text">
+            <h2>Rockero</h2>
+            <p><strong>Rockero</strong> Bred by Hernan Pieres in Sotogrande, Rockero is the last foal of the great                   Don Urbano Rolinga (Vasco Mambo x Celosa). Rockero has an absolutely exceptional character and has been a joy to train. His mother Malena was an incredibly quiet mare who broke her leg in a medium goal match against Adolfo Cambiaso and was retired to breeding before reaching her peak. Don Urbano Rolinga was played by Polito Pieres all around the world for almost 10 years, including in the Argentine Triple Crown.</p>
+            <p>Don Urbano Rolinga's frozen insemination doses are in short supply and cost 5000 EUR. Rockero breeds by live cover in Louchov, Czech Republic.</p>
+        </div>
+    </div>
+</section>
+<section id="pasture" class="info-section">
+    <div class="info-row reverse space">
+
+        <div class="info-text">
+            <h3>Pasture Breeding</h3>
+            <ul>
+                <li>bring your mare in mid-April (tested for Contagious Equine Metritis, we can arrange the test for you with our vet), after quarantine and familiarization over the fence, we will let the band of breeding mares onto a 10 ha pasture with Rockero</li>
+                <li>we can regularly scan the mares to detect pregnancy in case you want to collect the mare sooner</li>
+                <li>Rockero will be pulled from the herd in mid July and all remaining mares will be scanned on the 16th day after his departure</li>
+                <li>collect your mares in late July or leave them on our farm (150 EUR/month, 150 ha of grass and woodlands, sheds for inclement weather) for pasture livery. If the mares stay over the winter, we ask that you supply a suitable blanket, we blanket our pregnant mares too.</li>
+                <li>all vet and farrier fees to be paid separately</li>
+                <li>fee: 1500 EUR, including 3.5 months grass livery; if the mare is not scanned in foal, 1000 EUR will be returned to the mare’s owner</li>
+                <li>LFG - live foal guarantee. In case the mare aborts the pregnancy or the foal is stillborn, your mare can return for service in 2027 with only the livery fee (500 EUR) to be paid</li>
+            </ul>
+        </div>
+        <div class="info-image image-sm-hide">
+            <img src="./images/photo17.jpg" alt="Rockero on pasture">
+        </div>
+    </div>
+    <div class="info-row space">
+        <div class="info-image">
+            <img src="./images/photo3.jpg" alt="Rockero with mare">
+        </div>
+        <div class="info-text">
+            <h3>In-hand breeding</h3>
+            <ul>
+                <li>for playing/performance mares, feel free to bring the mares to the farm when they are in heat</li>
+                <li>mares need to be tested for Contagious Equine Metritis</li>
+                <li>cost: 1000 EUR, 15 EUR/day for grass livery (includes grass/hay and water)</li>
+                <li>LFG  - live foal guarantee. In case the mare aborts the pregnancy or the foal is stillborn, your mare can return for service in 2027 free of charge</li>
+            </ul>
+        </div>
+    </div>
+</section>
+<section id="retirement" class="info-section-simple">
+    <div class="info-row space">
+        <div class="info-text">
+            <h3>Breeding & Retirement</h3>
+            <p>If you have a mare under 18 years of age, who has played polo and perhaps suffered an injury that makes her no longer suitable for riding, we will have a look – for selected mares, we are happy to let them run with Rockero for the summer free of charge. If the mare is scanned in foal, we will retain the mare and guarantee a happy retirement in a big herd after her breeding days are over. If the mare does not get pregnant, we only ask the owner to cover the delivery and pickup of the horse – we will cover the livery and vet/farrier fees for the summer.</p>
+        </div>
+
+        <div class="info-image">
+            <img src="./images/photo19.jpeg" alt="Rockero on pasture">
+        </div>
+
+    </div>
+</section>
+<section id="gallery" class="section-gallery">
+    <h2>Photo Gallery</h2>
+    <div class="gallery">
+        <img src="./images/photo1.jpg" alt="1">
+        <img src="./images/photo2.jpg" alt="2">
+        <img src="./images/photo3.jpg" alt="3">
+    </div>
+    <!-- Modal -->
+    <div id="modal" class="modal">
+        <span class="close">&times;</span>
+        <img class="modal-img" id="modalImg">
+        <span class="arrow left">&#10094;</span>
+        <span class="arrow right">&#10095;</span>
+    </div>
+</section>
+<section id="video-gallery" class="section-gallery">
+    <h2>Video Gallery</h2>
+    <div class="video-gallery">
+
+
+        <video class="video-thumb" muted poster="./images/video1-thumb.png">
+            <source src="./videos/video1.mp4" type="video/mp4">
+        </video>
+        <video class="video-thumb" muted poster="./images/video2-thumb.png">
+            <source src="./videos/video2.mp4" type="video/mp4">
+        </video>
+        <video class="video-thumb" muted poster="./images/video3-thumb.png">
+            <source src="./videos/video3.mp4" type="video/mp4">
+        </video>
+        <video class="video-thumb" muted poster="./images/video4-thumb.png">
+            <source src="./videos/video4.mp4" type="video/mp4">
+        </video>
+        <video class="video-thumb" muted poster="./images/video5-thumb.png">
+            <source src="./videos/video5.mp4" type="video/mp4">
+        </video>
+    </div>
+    <div id="videoModal" class="modal">
+        <span class="close video-close">&times;</span>
+        <video id="modalVideo" controls></video>
+        <span class="arrow left video-left">&#10094;</span>
+        <span class="arrow right video-right">&#10095;</span>
+    </div>
+</section>
+
+<section id="contact" class="info-section contact-card">
+    <h2>Contact</h2>
+
+    <p><a href="https://www.instagram.com/oremountainspolo/">oremountainspolo</a></p>
+    <p><a href="tel:+420775159372">+420 775 159 372</a></p>
+
+</section>
+
+<footer>
+    <p>&copy; 2026</p>
+</footer>
+
+</body>
+</html>
